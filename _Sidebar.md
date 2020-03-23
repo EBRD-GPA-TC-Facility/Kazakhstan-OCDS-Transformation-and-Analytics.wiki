@@ -9,7 +9,7 @@
   - [Tender stage]()
   - [Contract stage]() 
   - [Implementation stage]() 
-  - [Parties]()
+  - [Parties](https://github.com/EBRD-GPA-TC-Facility/Kazakhstan-OCDS-Transformation-and-Analytics/wiki/Parties)
   - [Other Reports]()
 
  
