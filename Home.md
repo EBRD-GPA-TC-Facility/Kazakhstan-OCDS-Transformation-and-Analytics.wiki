@@ -46,5 +46,5 @@ The EBRD-developed vision to achieve these objectives contains two primary point
 ## Additional Information
 ---
 
-* [GitHub repository](https://github.com/DPAteam/Kazakhstan-OCDS-Transformation-and-Analytics)
-* [Summary case study]()
+* [GitHub repository](https://github.com/EBRD-GPA-TC-Facility/Kazakhstan-OCDS-Transformation-and-Analytics)
+* [Summary case study](https://github.com/EBRD-GPA-TC-Facility/Kazakhstan-OCDS-Transformation-and-Analytics)
