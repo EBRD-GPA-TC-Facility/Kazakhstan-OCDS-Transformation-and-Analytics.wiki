@@ -4,7 +4,7 @@
 
 **[Technological Solution and Implementation]()** 
 
-**[Explorer]()**
+**[Explorer](https://github.com/EBRD-GPA-TC-Facility/Kazakhstan-OCDS-Transformation-and-Analytics/wiki/Explorer)**
   - [Planning stage]()
   - [Tender stage]()
   - [Contract stage]() 
