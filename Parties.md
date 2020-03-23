@@ -20,7 +20,7 @@ _Figure 1 Buyer Profile_
 | Dashboard title     | Buyer Geography | 
 | :---                             |:---                | 
 |Dashboard purpose/problem statement |Geographical location of contracting authorities in public procurement |
-| List graphs displayed            | Map, Regions rating, buyers regionality  | 
+| List graphs displayed            | Map, regions rating, buyers regionality  | 
 | List of KPIs are visualised    | Number of lots, lots value, average number of bids in lot, non-resident bidders percentage  * [KPI Methodology](https://github.com/EBRD-GPA-TC-Facility/Kazakhstan-OCDS-Transformation-and-Analytics/blob/master/Documetation%20of%20the%20TC%20Deliverables/20190529_Kazakhstan_KPI_Methodology-%20Public%20Procurement%20Reporting%20Module%20-En.pdf)| 
 | List of tables displayed               | None | 
 | Filter parameters | Tender publication date, non-resident bidder, non-resident winner, region (country), non-resident disqualification | 
