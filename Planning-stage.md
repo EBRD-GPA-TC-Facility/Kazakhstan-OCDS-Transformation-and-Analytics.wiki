@@ -41,6 +41,6 @@ _Figure 2 Examples of planning tabs_
 | OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Planning section](https://standard.open-contracting.org/latest/en/schema/reference/#planning) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [ Information about lots]( https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) *[Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract) *[ Implementation section](https://standard.open-contracting.org/latest/en/schema/reference/#implementation) with additional fields which are not covered by the standard| 
 | Intended user  | professional users, the government | 
 
-_Figure 3 Plan execution dashboards_
+_Figure 3 Plan execution_
 
 ![](https://github.com/EBRD-GPA-TC-Facility/Kazakhstan-OCDS-Transformation-and-Analytics/blob/master/Figures/Plan%20execution%20dashboards.png)
