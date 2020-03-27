@@ -33,7 +33,7 @@ _Figure 2 Examples of planning tabs_
 ---
 | Dashboard title     | Plan execution | 
 | :---                             |:---                | 
-|Dashboard purpose/problem statement |A set of plan execution dashboards present information on the status of procurement plans from different government departments and public entities for the purchase goods, services and works within their annual budget|
+|Dashboard purpose/problem statement | Plan execution dashboard presents information on the status of procurement plans from different government departments and public entities for the purchase goods, services and works within their annual budget|
 | List graphs displayed            | Buyer rating, rating of procurement methods, subject-matters rating, actual lots value vs planned | 
 | List of KPIs are visualised    | Plans value, lots value, percentage of plan execution (lots), amounts of payments, contract’s value, percentage of plan execution (contracts) * [KPI Methodology](https://github.com/EBRD-GPA-TC-Facility/Kazakhstan-OCDS-Transformation-and-Analytics/blob/master/Documetation%20of%20the%20TC%20Deliverables/20190529_Kazakhstan_KPI_Methodology-%20Public%20Procurement%20Reporting%20Module%20-En.pdf)| 
 | List of tables displayed               | None| 
