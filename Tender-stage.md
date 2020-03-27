@@ -147,7 +147,7 @@ _Figure 9 Non-price criteria evaluation_
 
 | Dashboard title     | Complaints  | 
 | :---                             |:---                | 
-|Dashboard purpose/problem statement |Complaints dashboard allows for analysis of the nature of complaint statutes and its type, while also allowing the examination of the correlation between submitted complaints and groups of the purchased procurements.|
+|Dashboard purpose/problem statement |Complaints dashboard allows for an analysis of the nature of complaint statutes and its type, while also allowing the examination of the correlation between submitted complaints and groups of the purchased procurements.|
 | List of graphs displayed            | Procuring method rating, buyers rating, complaints rating, items rating, complaint status, the reason for complaint | 
 | List of KPIs are visualised    | Number of complaints, average length of time to start the review, average length of time to review a complaint, average length of time for processing a complaint.   * [KPI Methodology](https://github.com/EBRD-GPA-TC-Facility/Kazakhstan-OCDS-Transformation-and-Analytics/blob/master/Documetation%20of%20the%20TC%20Deliverables/20190529_Kazakhstan_KPI_Methodology-%20Public%20Procurement%20Reporting%20Module%20-En.pdf)| 
 | List of tables displayed               | None| 
