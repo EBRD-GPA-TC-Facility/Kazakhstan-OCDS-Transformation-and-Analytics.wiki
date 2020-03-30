@@ -10,6 +10,6 @@
   - [Tender stage](https://github.com/EBRD-GPA-TC-Facility/Kazakhstan-OCDS-Transformation-and-Analytics/wiki/Tender-stage)
   - [Contract stage](https://github.com/EBRD-GPA-TC-Facility/Kazakhstan-OCDS-Transformation-and-Analytics/wiki/Contract-stage) 
   - [Implementation stage](https://github.com/EBRD-GPA-TC-Facility/Kazakhstan-OCDS-Transformation-and-Analytics/wiki/Implementation-stage) 
-  - [Other Reports]()
+  - [Other Reports](https://github.com/EBRD-GPA-TC-Facility/Kazakhstan-OCDS-Transformation-and-Analytics/wiki/Other-Reports)
 
  
