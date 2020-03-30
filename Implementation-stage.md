@@ -11,7 +11,7 @@
 | OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [ Information about lots]( https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) *[Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract) *[ Implementation section](https://standard.open-contracting.org/latest/en/schema/reference/#implementation) with additional fields which are not covered by the standard| 
 | Intended user  | professional users, the government | 
 
-_Figure 1 Contracts implementation _
+_Figure 1 Contracts implementation_
 
 ![](https://github.com/EBRD-GPA-TC-Facility/Kazakhstan-OCDS-Transformation-and-Analytics/blob/master/Figures/Contracts%20implementation.png)
 
