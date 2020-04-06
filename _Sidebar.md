@@ -2,7 +2,7 @@
 
 **[Home](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/wiki)**
 
-**[Technological Solution and Implementation]()** 
+**[Technological Solution and Implementation](https://github.com/EBRD-GPA-TC-Facility/Kazakhstan-OCDS-Transformation-and-Analytics/wiki/Technological-solution-and-implementation)** 
 
 **[Explorer](https://github.com/EBRD-GPA-TC-Facility/Kazakhstan-OCDS-Transformation-and-Analytics/wiki/Explorer)**
    - [Parties](https://github.com/EBRD-GPA-TC-Facility/Kazakhstan-OCDS-Transformation-and-Analytics/wiki/Parties)
