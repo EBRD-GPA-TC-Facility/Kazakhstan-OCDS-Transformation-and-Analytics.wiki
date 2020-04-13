@@ -14,7 +14,7 @@ This process is shown in Figure 1.
 
 _Figure 1: OCDS Transformation and Analytics_
 
-![](https://github.com/DPAteam/Kazakhstan-OCDS-Transformation-and-Analytics/blob/master/Figures/Architecture.png)
+![](https://github.com/DPAteam/Kazakhstan-OCDS-Transformation-and-Analytics/blob/master/Figures/BI%20purpose%20Data%20Audience.png)
 
 The process of developing this data extraction and transformation system has a number of steps. First, there is a systems exploration stage. During this stage, the project team describes the processes by which the eProcurement system operates, it conducts technical analysis of these business processes and models them using business process modelling notation (BPMN). Following this, an analysis of the system database is conducted in order to understand how it operates, to assess the quality and consistency of the data, and to judge how best to extract the data. Following this, business analysis is conducted in order to map the data in the database onto the OCDS standard. 
 Once these analytical phases are complete, the project team develops the APIs through which the data is extracted from the live eProcurement systems and those through which the data is made available for the business intelligence tool also developed.
@@ -29,6 +29,6 @@ Drawing on these dashboards, the data analytics tool - “Explorer” has been p
 
 _Figure 2: Data analytics tool_
 
-![](https://github.com/DPAteam/Kazakhstan-OCDS-Transformation-and-Analytics/blob/master/Figures/BI%20purpose%20Data%20Audience.png)
+![](https://github.com/DPAteam/Kazakhstan-OCDS-Transformation-and-Analytics/blob/master/Figures/Architecture.png)
 
 The EBRD provided support to the public authorities for the development of the business intelligence tool. This includes not just technical support in relation to the digital tools being used, but support regarding the methodologies to use to calculate the measures of the various procurement procedures. This was done to ensure the proper alignment of the procurement processes followed and the indicators used to measure them.
