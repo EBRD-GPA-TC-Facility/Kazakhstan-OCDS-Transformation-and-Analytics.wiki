@@ -4,7 +4,7 @@
 
 **[Technological Solution and Implementation](https://github.com/EBRD-GPA-TC-Facility/Kazakhstan-OCDS-Transformation-and-Analytics/wiki/Technological-solution-and-implementation)** 
 
-**[Explorer](https://github.com/EBRD-GPA-TC-Facility/Kazakhstan-OCDS-Transformation-and-Analytics/wiki/Explorer)**
+**[Explorer](https://github.com/EBRD-GPA-TC-Facility/Kazakhstan-OCDS-Transformation-and-Analytics/wiki/Parties)**
    - [Parties](https://github.com/EBRD-GPA-TC-Facility/Kazakhstan-OCDS-Transformation-and-Analytics/wiki/Parties)
   - [Planning stage](https://github.com/EBRD-GPA-TC-Facility/Kazakhstan-OCDS-Transformation-and-Analytics/wiki/Planning-stage)
   - [Tender stage](https://github.com/EBRD-GPA-TC-Facility/Kazakhstan-OCDS-Transformation-and-Analytics/wiki/Tender-stage)
